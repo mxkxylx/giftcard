@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Natalyah 💙</title>
+  <style>
+    body {
+      background: linear-gradient(#ffb7d5, #ffdde8);
+      font-family: 'Arial', sans-serif;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    h1 {
+      color: white;
+      font-size: 40px;
+      text-shadow: 2px 2px #ff6fa3;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: white;
+      font-size: 22px;
+      text-align: center;
+      max-width: 300px;
+    }
+
+    button {
+      margin-top: 20px;
+      background: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 18px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .heart {
+      position: absolute;
+      font-size: 20px;
+      animation: floatUp 4s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-600px); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hi, I really hope you can forfive me someday for what I said to you I'm really sorry 💖</h1>
+  <p>I made you a little e-card because you deserve an apology honestly more but Natalyah you mean so much to me I'm so sorry for everything I've put you through these past 4-5 years and previously. I'm sorry for always lying to you and for constantly satnding you up in the past and for being inconsistant with you and making you feel unseen unheard and unwanted and for neglecting you so many times and not being there for you when you needed someone and I'm really sorry for being a huge jerk 2 years ago and previously I'm sorry for all the broken promises I've made you and didn't keep. I don't want us to never speak to each other again or never see each other again. I want to share everything with you everything I do in life everywhere I go I want you there with me even if it's just as friends. I can't stop thinking about you and all the time we spent together I really want to share so much with you I want to bring you everywhere with me and just show you how much fun we can really have together that's all I been thinking about all year is just how much better things would be if you were there with me I wish you did come with me. But I'm really sorry I really fucked a lot of things up with us I wanna be there for you I wanna makes things right or atleast be on good terms with you I know I've apolagized countless of times but I mean it I'm sorry and I hope you are doing well 💙. -Makayla</p>
+
+  <button onclick="reveal()">Click me ✨</button>
+
+  <p id="secret" style="display:none; margin-top:20px; font-size:24px;">
+    You’re amazing. 🌷
+  </p>
+
+  <script>
+    function reveal() {
+      document.getElementById("secret").style.display = "block";
+    }
+
+    // floating hearts
+    setInterval(() => {
+      const h = document.createElement("div");
+      h.classList.add("heart");
+      h.textContent = "💗";
+      h.style.left = Math.random() * window.innerWidth + "px";
+      h.style.top = "100vh";
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 4000);
+    }, 400);
+  </script>
+
+</body>
+</html>
